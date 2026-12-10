@@ -54,7 +54,7 @@ The pitch deck and the source brand files are in the separate `verent` repo.
 
 ## Photo credits
 
-The photos come from [Unsplash](https://unsplash.com) and are free to use under the [Unsplash License](https://unsplash.com/license). Each file in `assets/photos/` was downloaded from `https://unsplash.com/photos/<id>`:
+The photos come from [Unsplash](https://unsplash.com) and are free to use under the [Unsplash License](https://unsplash.com/license). Each file in `assets/photos/` was downloaded from `https://images.unsplash.com/photo-<id>`:
 
 | File | Unsplash photo id |
 | --- | --- |
@@ -78,4 +78,3 @@ The photos come from [Unsplash](https://unsplash.com) and are free to use under 
 | area-kilimani.jpg | 1585523658894-cc78fc2c8f67 |
 | agents-banner.jpg | 1628144688607-c373d8e3f31b |
 
-The ids above are the image ids from images.unsplash.com.
