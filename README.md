@@ -1,5 +1,7 @@
 # Verent website
 
+**Live site:** https://ebuks247.github.io/verent-website/
+
 The marketing site for **Verent**, a rental marketplace for Lagos and Nairobi where every listing has been visited by our team.
 
 This is a plain HTML, CSS and JavaScript site with no build step.
