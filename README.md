@@ -16,11 +16,14 @@ Then open http://localhost:8000.
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The homepage |
-| `styles.css` | Layout, components and responsive rules |
-| `script.js` | Sample listings, the search, the type filters, the city switch (₦ per year or KSh per month) and saved homes |
+| `index.html`, `script.js` | Homepage: search, filters, listing cards, neighbourhoods |
+| `listing.html`, `listing.js`, `listing.css` | Listing page, opened as `listing.html?id=<listing id>` |
+| `common.js` | Shared sample listings, city settings, card markup and saved homes |
+| `styles.css` | Shared layout, header, footer, cards and buttons |
 | `assets/` | Verent logo, mark and app icon (SVG) |
-| `assets/photos/` | Photos from Unsplash (see Photo credits) |
+| `assets/photos/`, `assets/photos/rooms/` | Photos from Unsplash (see Photo credits) |
+| `assets/pano/` | 360° panoramas from Poly Haven (CC0) |
+| `assets/vendor/` | [Pannellum](https://pannellum.org) 2.5.6, the 360° viewer (MIT licence) |
 
 ## Page sections
 
@@ -32,6 +35,22 @@ The layout follows property and stay sites such as Nigeria Property Centre, Airb
 4. **Renting through Verent:** four short promises to renters.
 5. **Agent or landlord banner:** the offer for agents and landlords, with calls to action.
 6. **Footer:** link columns for renters, agents, Lagos and Nairobi.
+
+## Listing page
+
+Clicking any listing card opens its page. The layout follows Apartments.com, with Airbnb and Booking.com styling:
+
+- **Title bar:** breadcrumb, title, street and area, the "Verified" date badge, and Share and Save buttons.
+- **Gallery:** one large photo and four small ones. "Show all photos" opens a full-screen viewer that works with the arrow keys and thumbnails. "360° tour" opens a full-screen panorama.
+- **Sticky section tabs:** Overview, Pricing and fees, Amenities, Location, Agent and reviews.
+- **Overview:** key facts (rent, beds, baths, size, available date), the Verent verification record, a description, and a table of home details.
+- **Pricing and fees:** every cost due before move-in, with a total. Lagos shows yearly rent plus agency, legal, caution and service charge. Nairobi shows the first month, deposit and utility deposits. A pay-monthly or money-protection note follows.
+- **Amenities:** a two-column checklist.
+- **360° virtual tour:** an inline panorama that loads when you press start.
+- **Location:** an OpenStreetMap map of the area and nearby places with distances. The exact address is shared only after a viewing is booked.
+- **Lease terms**, plus the **agent's profile** with rating, rentals closed, licence and tenant reviews.
+- **Sticky contact card:** price, total to move in, a free-viewing booking form (pick a day and time, name and phone), and Message and Call buttons. On mobile it becomes a bottom bar with the price and "Request viewing".
+- **Similar verified homes** in the same city.
 
 ## Brand
 
@@ -46,10 +65,12 @@ The pitch deck and the source brand files are in the separate `verent` repo.
 
 ## Before going live
 
-- **The listings, prices, agents and ratings are sample data** in `script.js`. Replace them with real verified homes from a backend or API.
-- **Search and filters run in the browser** against the sample data.
+- **The listings, prices, agents, reviews and distances are sample data** in `common.js`. Replace them with real verified homes from a backend or API.
+- **The viewing form, Message and Call don't send anything yet.** The form only shows a confirmation on the page.
+- **Search and filters run in the browser** against the sample data. Saved homes are stored only in this browser.
 - **The "Sign in", "List a property" and "Join as an agent" links don't go anywhere yet.**
-- **Some photos are illustrative,** not real Verent listings. Use your own verification photos at launch.
+- **Photos and 360° panoramas are illustrative.** Use your own verification photos and 360° captures at launch.
+- **Map pins are approximate** area locations.
 - Add analytics, a privacy notice and terms of use. These are needed under Nigeria's data protection law (NDPA) and Kenya's Data Protection Act.
 
 ## Photo credits
@@ -78,3 +99,25 @@ The photos come from [Unsplash](https://unsplash.com) and are free to use under 
 | area-kilimani.jpg | 1585523658894-cc78fc2c8f67 |
 | agents-banner.jpg | 1628144688607-c373d8e3f31b |
 
+Room photos in `assets/photos/rooms/` (same source):
+
+| File | Unsplash photo id |
+| --- | --- |
+| bed-a.jpg | 1560448075-57d0285fc59b |
+| bed-b.jpg | 1758803275226-1bfc87aa6660 |
+| bath-a.jpg | 1584622650111-993a426fbf0a |
+| bath-b.jpg | 1631048499052-e6d9f305d2c0 |
+| bath-c.jpg | 1629079447777-1e605162dc8d |
+| kitchen-a.jpg | 1630699376167-3870469e7598 |
+| kitchen-b.jpg | 1689043528099-2ba014dd7c64 |
+| kitchen-c.jpg | 1702014861373-527115231f8c |
+| living-a.jpg | 1629042306558-7d1e15cc02fa |
+| living-b.jpg | 1738168246881-40f35f8aba0a |
+| living-c.jpg | 1665249934445-1de680641f50 |
+| living-d.jpg | 1613575831056-0acd5da8f085 |
+| living-e.jpg | 1662454419736-de132ff75638 |
+| empty-a.jpg | 1630699144867-37acec97df5a |
+| dining-a.jpg | 1617806118233-18e1de247200 |
+| dining-b.jpg | 1602872030490-4a484a7b3ba6 |
+
+360° panoramas in `assets/pano/` are from [Poly Haven](https://polyhaven.com) (CC0): `living-empty.jpg` from "lebombo", `furnished-suite.jpg` from "hotel_room", and `tiled-flat.jpg` from "small_empty_house". They were resized to 4096 × 2048.
