@@ -3,244 +3,225 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Verent: verified homes, real prices</title>
-  <meta name="description" content="Rent a home in Lagos or Nairobi that our team has visited. Real rent, real fees, no inspection fees, and your deposit held until you get the keys.">
+  <title>Verent: verified homes for rent in Lagos and Nairobi</title>
+  <meta name="description" content="Search flats, mini flats, self contains and duplexes for rent in Lagos and Nairobi. Every home is visited by Verent, with no inspection fees.">
   <link rel="icon" href="assets/verent-app-icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-11.5A7 7 0 0 1 19 9.5C19 14.7 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6M3 13h18v5M21 13v-2a3 3 0 0 0-3-3h-7v5M7 10.5h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2zM6 12V6a2 2 0 0 1 3.6-1.2M7 19l-1 2M17 19l1 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z" fill="currentColor" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z" fill="currentColor"/></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.7-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.8-7.5-9.5V6L12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 12l2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 4.5l18 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M12 14h2M16 14h.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a href="#" class="brand" aria-label="Verent home">
-        <img src="assets/verent-mark.svg" alt="" width="22" height="34">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#" class="logo" aria-label="Verent home">
+        <img src="assets/verent-mark.svg" alt="" width="20" height="31">
         <span>verent</span>
       </a>
-      <nav aria-label="Main">
-        <ul class="nav">
-          <li><a href="#how">How we verify</a></li>
-          <li><a href="#renters">For renters</a></li>
-          <li><a href="#agents">For agents</a></li>
-          <li><a href="#cities">Cities</a></li>
-        </ul>
+      <nav class="mainnav" aria-label="Main">
+        <a href="#listings" aria-current="page">Rent</a>
+        <a href="#listings" data-jump="shortlet">Short-lets</a>
+        <a href="#areas">Neighbourhoods</a>
+        <a href="#owners">For agents</a>
       </nav>
-      <a class="btn btn-small" href="#join">Join as an agent</a>
+      <div class="topbar-actions">
+        <a class="link-btn" href="#owners">List a property</a>
+        <a class="btn btn-outline" href="#">Sign in</a>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <h1>Every home on Verent has been visited by our team.</h1>
-          <p class="lede">Rent in Lagos or Nairobi without fake listings or inspection fees. You see the real rent and every fee before you view, and your deposit stays safe until you have the keys.</p>
+      <img class="hero-bg" src="assets/photos/hero.jpg" alt="" width="1800" height="1000">
+      <div class="wrap hero-inner">
+        <h1>Find a home to rent that someone has actually checked</h1>
+        <p class="hero-sub">Flats, self contains and duplexes in Lagos and Nairobi. Every listing on Verent is visited by our team before it goes live.</p>
 
-          <form class="search" id="search" aria-label="Search homes">
-            <fieldset class="city-switch">
-              <legend class="visually-hidden">City</legend>
-              <label><input type="radio" name="city" value="lagos" checked><span>Lagos</span></label>
-              <label><input type="radio" name="city" value="nairobi"><span>Nairobi</span></label>
-            </fieldset>
-            <div class="search-fields">
-              <label class="field">
-                <span class="field-label">Area</span>
-                <input type="text" name="area" id="area" placeholder="Yaba, Lekki, Ikeja…" autocomplete="off">
-              </label>
-              <label class="field">
-                <span class="field-label" id="budget-label">Budget per year</span>
-                <select name="budget" id="budget">
-                  <option>Up to ₦1.5M</option>
-                  <option>₦1.5M – ₦3M</option>
-                  <option selected>₦3M – ₦6M</option>
-                  <option>Over ₦6M</option>
-                </select>
-              </label>
-              <button class="btn" type="submit">Search homes</button>
-            </div>
-            <p class="search-note" id="search-note" role="status"></p>
-          </form>
-        </div>
-
-        <aside class="record" aria-label="Example verified listing">
-          <div class="record-photo" aria-hidden="true">
-            <svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMax slice">
-              <rect width="320" height="150" fill="#E9E4FF"/>
-              <circle cx="262" cy="38" r="18" fill="#C6F432"/>
-              <rect x="40" y="46" width="120" height="104" fill="#5536F0"/>
-              <rect x="160" y="70" width="96" height="80" fill="#3B1FD1"/>
-              <g fill="#C6F432">
-                <rect x="56" y="62" width="22" height="16" rx="2"/><rect x="89" y="62" width="22" height="16" rx="2"/><rect x="122" y="62" width="22" height="16" rx="2"/>
-                <rect x="56" y="92" width="22" height="16" rx="2"/><rect x="122" y="92" width="22" height="16" rx="2"/>
-              </g>
-              <g fill="#9C88FF">
-                <rect x="89" y="92" width="22" height="16" rx="2"/>
-                <rect x="176" y="86" width="20" height="14" rx="2"/><rect x="220" y="86" width="20" height="14" rx="2"/>
-                <rect x="176" y="112" width="20" height="14" rx="2"/><rect x="220" y="112" width="20" height="14" rx="2"/>
-              </g>
-              <rect x="89" y="122" width="22" height="28" fill="#17123A"/>
-            </svg>
-            <span class="record-tag">Example listing</span>
+        <form class="searchbox" id="search" role="search" aria-label="Search homes to rent">
+          <div class="search-tabs" role="tablist" aria-label="City">
+            <button type="button" role="tab" class="search-tab" aria-selected="true" data-city="lagos">Lagos</button>
+            <button type="button" role="tab" class="search-tab" aria-selected="false" data-city="nairobi">Nairobi</button>
           </div>
-          <div class="record-body">
-            <div class="record-head">
-              <div>
-                <h2 class="record-title">2-bedroom flat</h2>
-                <p class="record-place">Alagomeji, Yaba, Lagos</p>
-              </div>
-              <p class="record-price"><strong>₦3,500,000</strong><span>per year</span></p>
-            </div>
-            <h3 class="record-sub">Verification record</h3>
-            <ol class="checks">
-              <li><span class="tick" aria-hidden="true"></span>Visited by Verent field officer on 3 Dec 2026</li>
-              <li><span class="tick" aria-hidden="true"></span>Owner confirmed with title documents</li>
-              <li><span class="tick" aria-hidden="true"></span>Rent and fees confirmed with the landlord</li>
-              <li><span class="tick" aria-hidden="true"></span>Photos taken on the visit, not supplied</li>
-            </ol>
-            <dl class="fees">
-              <div><dt>Agency fee</dt><dd>10%</dd></div>
-              <div><dt>Legal fee</dt><dd>5%</dd></div>
-              <div><dt>Inspection fee</dt><dd>None</dd></div>
-            </dl>
+          <div class="search-row">
+            <label class="sfield sfield-loc">
+              <span>Location</span>
+              <input type="text" name="q" id="q" placeholder="Area or estate, e.g. Yaba, Lekki Phase 1" autocomplete="off">
+            </label>
+            <label class="sfield">
+              <span>Property type</span>
+              <select name="type" id="type"></select>
+            </label>
+            <label class="sfield">
+              <span>Bedrooms</span>
+              <select name="beds" id="beds">
+                <option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option>
+              </select>
+            </label>
+            <label class="sfield">
+              <span id="price-label">Max rent per year</span>
+              <select name="max" id="max"></select>
+            </label>
+            <button class="btn btn-search" type="submit"><svg width="20" height="20"><use href="#i-search"/></svg><span>Search</span></button>
           </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- How we verify -->
-    <section class="section" id="how">
-      <div class="wrap">
-        <h2 class="section-title">How a home gets the Verent check</h2>
-        <p class="section-lede">A listing goes live only after these four steps. If anything changes, such as the rent or the owner, the check comes off until we visit again.</p>
-        <ol class="steps">
-          <li>
-            <h3>We visit the home</h3>
-            <p>A field officer goes in person, confirms the address and that the flat is actually available.</p>
-          </li>
-          <li>
-            <h3>We confirm the owner</h3>
-            <p>We check title documents or the management agreement, so you only pay someone with the right to let it.</p>
-          </li>
-          <li>
-            <h3>We record the real price</h3>
-            <p>Rent, agency fee, legal fee and service charge are written down with the landlord. What you see is what you pay.</p>
-          </li>
-          <li>
-            <h3>We take the photos</h3>
-            <p>Every picture comes from our visit, so the flat looks the way it does today.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Renters -->
-    <section class="section section-tint" id="renters">
-      <div class="wrap split">
-        <div>
-          <h2 class="section-title">Renting with Verent</h2>
-          <p class="section-lede">Searching is free. You pay nothing to view a home.</p>
-        </div>
-        <dl class="benefits">
-          <div>
-            <dt>No inspection fees</dt>
-            <dd>Book viewings in the app. Agents are paid when you sign, not each time you look.</dd>
-          </div>
-          <div>
-            <dt>Your deposit is held safely</dt>
-            <dd>Rent and deposit go to a licensed payment partner and reach the landlord only after you confirm you have the keys.</dd>
-          </div>
-          <div>
-            <dt>Pay rent monthly</dt>
-            <dd>Can't pay a year upfront? Our finance partners pay the landlord, and you pay them back each month.</dd>
-          </div>
-          <div>
-            <dt>Know the going rate</dt>
-            <dd>See average rents by area, built from homes we have verified, before you agree a price.</dd>
-          </div>
-          <div>
-            <dt>Rate your agent</dt>
-            <dd>After you move in, you rate the agent. Their score is public, so good agents rise to the top.</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- Agents -->
-    <section class="section agents" id="agents">
-      <div class="wrap split">
-        <div>
-          <h2 class="section-title">Anyone can join as an agent</h2>
-          <p class="section-lede">List homes, get matched with serious tenants and build a reputation that brings you more business.</p>
-          <ul class="agent-points">
-            <li>Free for your first 3 listings, then a monthly Pro plan</li>
-            <li>We verify your listings, so tenants trust them</li>
-            <li>Earn from completed rentals, with payment through Verent</li>
-            <li>A public profile with your ratings and closed deals</li>
-          </ul>
-        </div>
-
-        <form class="join" id="join" aria-labelledby="join-title" novalidate>
-          <h3 id="join-title">Get early access</h3>
-          <p class="join-note">We're launching in Lagos and Nairobi. Leave your details and we'll contact you before we open in your area.</p>
-          <label class="field">
-            <span class="field-label">Full name</span>
-            <input type="text" name="name" autocomplete="name" required>
-          </label>
-          <label class="field">
-            <span class="field-label">Phone or WhatsApp</span>
-            <input type="tel" name="phone" autocomplete="tel" required>
-          </label>
-          <label class="field">
-            <span class="field-label">I am</span>
-            <select name="role">
-              <option>An agent</option>
-              <option>A landlord</option>
-              <option>A developer</option>
-            </select>
-          </label>
-          <label class="field">
-            <span class="field-label">City</span>
-            <select name="city">
-              <option>Lagos</option>
-              <option>Nairobi</option>
-            </select>
-          </label>
-          <button class="btn btn-lime" type="submit">Request early access</button>
-          <p class="form-status" id="join-status" role="status"></p>
         </form>
+
+        <ul class="hero-trust">
+          <li><svg width="18" height="18"><use href="#i-check"/></svg>Visited in person</li>
+          <li><svg width="18" height="18"><use href="#i-check"/></svg>No inspection fees</li>
+          <li><svg width="18" height="18"><use href="#i-check"/></svg>Deposit held until you get the keys</li>
+        </ul>
       </div>
     </section>
 
-    <!-- Cities -->
-    <section class="section" id="cities">
+    <section class="block" id="listings" aria-labelledby="listings-title">
       <div class="wrap">
-        <h2 class="section-title">Starting in two cities</h2>
-        <p class="section-lede">We launch neighbourhood by neighbourhood, so there are always enough verified homes to choose from.</p>
-        <div class="cities">
-          <article class="city">
-            <h3>Lagos</h3>
-            <p class="city-meta">Pay by bank transfer, card, Paystack or Flutterwave</p>
-            <ul class="areas"><li>Lekki</li><li>Yaba</li><li>Ikeja</li><li>Surulere</li></ul>
-          </article>
-          <article class="city">
-            <h3>Nairobi</h3>
-            <p class="city-meta">Pay by M-Pesa, card or bank</p>
-            <ul class="areas"><li>Kilimani</li><li>Westlands</li><li>Kileleshwa</li><li>Ruaka</li></ul>
-          </article>
+        <div class="block-head">
+          <div>
+            <h2 id="listings-title">Verified homes in <span id="city-name">Lagos</span></h2>
+            <p class="block-sub" id="results-note">Checked by our field team in the last 30 days</p>
+          </div>
+          <a class="see-all" href="#">See all homes <svg width="16" height="16"><use href="#i-chev"/></svg></a>
+        </div>
+
+        <div class="chips" id="chips" role="toolbar" aria-label="Filter by property type"></div>
+
+        <div class="cards" id="cards" aria-live="polite"></div>
+        <p class="empty" id="empty" hidden>No verified homes match that search yet. Try another area or a higher budget.</p>
+      </div>
+    </section>
+
+    <section class="block block-grey" id="areas" aria-labelledby="areas-title">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <h2 id="areas-title">Popular neighbourhoods</h2>
+            <p class="block-sub">Where renters are searching right now</p>
+          </div>
+        </div>
+        <div class="areas">
+          <a class="area" href="#listings" data-area="Lekki" data-city="lagos">
+            <img src="assets/photos/area-lagos-island.jpg" alt="Aerial view of Lagos Island and the lagoon" loading="lazy">
+            <span class="area-name">Lekki and Ikoyi<small>Lagos</small></span>
+          </a>
+          <a class="area" href="#listings" data-area="Yaba" data-city="lagos">
+            <img src="assets/photos/area-lagos-mainland.jpg" alt="Rooftops of mainland Lagos" loading="lazy">
+            <span class="area-name">Yaba and Surulere<small>Lagos</small></span>
+          </a>
+          <a class="area" href="#listings" data-area="Ikeja" data-city="lagos">
+            <img src="assets/photos/ikeja-serviced.jpg" alt="Living room in a serviced flat in Ikeja" loading="lazy">
+            <span class="area-name">Ikeja GRA<small>Lagos</small></span>
+          </a>
+          <a class="area" href="#listings" data-area="" data-city="nairobi">
+            <img src="assets/photos/area-nairobi.jpg" alt="Nairobi skyline at sunset" loading="lazy">
+            <span class="area-name">Upper Hill and CBD<small>Nairobi</small></span>
+          </a>
+          <a class="area" href="#listings" data-area="Westlands" data-city="nairobi">
+            <img src="assets/photos/area-westlands.jpg" alt="Office and apartment towers in Westlands" loading="lazy">
+            <span class="area-name">Westlands<small>Nairobi</small></span>
+          </a>
+          <a class="area" href="#listings" data-area="Kilimani" data-city="nairobi">
+            <img src="assets/photos/area-kilimani.jpg" alt="Apartment tower among trees in Kilimani" loading="lazy">
+            <span class="area-name">Kilimani<small>Nairobi</small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="why-title">
+      <div class="wrap">
+        <h2 id="why-title">Renting through Verent</h2>
+        <ul class="why">
+          <li>
+            <span class="why-icon"><svg width="24" height="24"><use href="#i-walk"/></svg></span>
+            <h3>We visit every home</h3>
+            <p>Our field officer confirms the flat exists, is available and is owned by the person letting it.</p>
+          </li>
+          <li>
+            <span class="why-icon"><svg width="24" height="24"><use href="#i-cash"/></svg></span>
+            <h3>No inspection fees</h3>
+            <p>Book viewings free in the app. Agents are paid when you sign, not each time you look.</p>
+          </li>
+          <li>
+            <span class="why-icon"><svg width="24" height="24"><use href="#i-shield"/></svg></span>
+            <h3>Your deposit is protected</h3>
+            <p>Payment is held by a licensed partner and released to the landlord when you have the keys.</p>
+          </li>
+          <li>
+            <span class="why-icon"><svg width="24" height="24"><use href="#i-cal"/></svg></span>
+            <h3>Pay rent monthly</h3>
+            <p>Can't pay a full year upfront? Spread the rent over monthly payments with our finance partners.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="owners" id="owners" aria-labelledby="owners-title">
+      <div class="wrap owners-inner">
+        <img class="owners-img" src="assets/photos/agents-banner.jpg" alt="Row of new two-storey houses on an estate street" loading="lazy">
+        <div class="owners-copy">
+          <h2 id="owners-title">Agent or landlord? Let serious tenants find you</h2>
+          <p>List your first three properties free. We verify them, so they rank above unchecked listings, and you get paid through Verent when the tenancy is signed.</p>
+          <ul>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Public profile with tenant ratings</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Viewings booked for you in the app</li>
+            <li><svg width="18" height="18"><use href="#i-check"/></svg>Rent and deposits collected safely</li>
+          </ul>
+          <div class="owners-actions">
+            <a class="btn btn-lime" href="#">List a property</a>
+            <a class="btn btn-ghost" href="#">Join as an agent</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <img src="assets/verent-mark.svg" alt="" width="18" height="28">
-      <p><strong>verent</strong> Verified homes. Real prices.</p>
-      <p class="footer-small">Launching in Lagos and Nairobi.</p>
+  <footer class="footer">
+    <div class="wrap footer-cols">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-light" aria-label="Verent home">
+          <img src="assets/verent-mark.svg" alt="" width="20" height="31">
+          <span>verent</span>
+        </a>
+        <p>Verified homes. Real prices.</p>
+      </div>
+      <div>
+        <h3>Renters</h3>
+        <ul><li><a href="#listings">Search homes</a></li><li><a href="#">How verification works</a></li><li><a href="#">Pay rent monthly</a></li><li><a href="#">Report a listing</a></li></ul>
+      </div>
+      <div>
+        <h3>Agents and landlords</h3>
+        <ul><li><a href="#owners">List a property</a></li><li><a href="#">Join as an agent</a></li><li><a href="#">Pricing</a></li><li><a href="#">Agent rules</a></li></ul>
+      </div>
+      <div>
+        <h3>Lagos</h3>
+        <ul><li><a href="#">Lekki</a></li><li><a href="#">Yaba</a></li><li><a href="#">Ikeja</a></li><li><a href="#">Surulere</a></li></ul>
+      </div>
+      <div>
+        <h3>Nairobi</h3>
+        <ul><li><a href="#">Kilimani</a></li><li><a href="#">Westlands</a></li><li><a href="#">Kileleshwa</a></li><li><a href="#">Ruaka</a></li></ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Verent</p>
+      <p><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></p>
     </div>
   </footer>
 
